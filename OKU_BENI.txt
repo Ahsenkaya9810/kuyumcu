@@ -1,0 +1,16 @@
+ALTIN & DÖVİZ — MARKASIZ TV EKRANI
+
+- Ekranda bir kuyumcu ismi, marka logosu, reklam sloganı veya fotoğraf üzerine bindirilmiş yazı bulunmaz.
+- Sağ tarafta gerçek çekim 3 fotoğraf 8,5 saniyede bir değişir. Fotoğraflar Unsplash üzerindeki ücretsiz fotoğraflardır.
+- Kaynaklar:
+  1. Ashik Rabbani — Sıralı işlemeli altın bilezikler:
+     https://unsplash.com/photos/rows-of-ornate-gold-bangles-with-intricate-designs-lYCg4SbGres
+  2. Shengnan Gao — Kuyumcu vitrininde çok sayıda altın bilezik:
+     https://unsplash.com/photos/display-of-numerous-gold-bracelets-in-a-jewelry-store-cXpTTkvnvr0
+  3. Aslı Yaren Peker Kaya — Kapalıçarşı altın bilezikleri:
+     https://unsplash.com/photos/a-bunch-of-gold-bracelets-are-on-display-BxFfhW4I-lg
+- Lisans: https://unsplash.com/license — ücretsiz ticari kullanıma izin verir; ancak fotoğraf içindeki olası marka, eser ve tasarım hakları ayrıca değerlendirilmelidir. Bu bir mutlak telifsizlik garantisi değildir.
+- Fotoğraflar images.unsplash.com üzerinden yüklenmektedir; internet bağlantısı gerekir. İnternetsiz kullanım için gerçek fotoğrafları ayrıca lisanslı olarak indirip yerel dosya yollarına bağlamak gerekir.
+- Altın ve döviz fiyatları GERÇEK DEĞİLDİR. Örnek rakamlar veri.js içindedir. Bunları piyasaya dayandırmayın; çekim kullanımı için onaylayın.
+- Dört köşede yazısız, görselsiz şablon yok; doğrudan index.html açılabilir veya statik hosting kullanılabilir.
+- index.html, stil.css, uygulama.js, veri.js aynı dizinde kalmalıdır.
